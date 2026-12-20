@@ -7,6 +7,18 @@
   <title>About Me | Scott Organizing</title>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
   <style>
+    html, body {
+      overscroll-behavior: none;
+    }
+
+    body {
+      background-image: url('/organized_room.webp');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
     body {
       font-family: 'Quicksand', sans-serif;
       background-color: #f4f6f8;
@@ -17,6 +29,7 @@
 
     .container {
       max-width: 960px;
+      width: calc(100% - 120px);
       margin: 40px auto;
       background-color: #fff;
       padding: 40px;
@@ -39,6 +52,7 @@
 
     .text-section h1 {
       font-size: 2rem;
+      margin-top: 0;
       margin-bottom: 20px;
       color: #0077cc;
     }
@@ -62,10 +76,21 @@
       box-shadow: 0 2px 8px rgba(0,0,0,0.15);
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 480px) {
+      .about-wrapper {
+        flex-direction: column-reverse;
+        text-align: left;
+      }
+
+      .text-section, .image-section {
+        width: 100%;
+      }
+    }
+
+    @media (min-width: 481px) and (max-width: 767px) {
       .about-wrapper {
         flex-direction: column;
-        text-align: center;
+        text-align: left;
       }
 
       .text-section, .image-section {
@@ -79,12 +104,12 @@
     <div class="about-wrapper">
       <div class="text-section">
         <h1>About Me</h1>
-        <p>Hi there! My name is Scott. I've always had a knack for organizing, and over the past 2 years I've taken that skill and used it to help others. 
-        I've transformed bedrooms, kitchens, living rooms, basements, and storage rooms, and helped improve the lives of various people in the process.</p>
-        <p>Outside of organizing, I recently graduated from Miami University as a Supply Chain major, am a total geek about technology (I even fix computers on the side), 
-        am a car person (my dream car is a Maserati MC20), and watch a lot of anime.</p>
+        <p>Hi there! My name is Scott, and I've always been a natural organizer. Over the past 2 years, I've used that skill to help others by transforming 
+          bedrooms, kitchens, living rooms, basements, and storage rooms.</p>
+        <p>Outside of organizing, I recently graduated from Miami University as a Supply Chain Management major, am a total geek about technology 
+          (I even fix computers on the side) and am a car person.</p>
         <div class="back-link">
-          <a href="/">← Back to Home</a>
+          <a href="/index.html">← Back to Home</a>
         </div>
       </div>
       <div class="image-section">
