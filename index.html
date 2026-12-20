@@ -14,7 +14,9 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      overscroll-behavior: none;
+      @media (min-width: 481px) {
+        overscroll-behavior: none;
+      }
       font-family: 'Quicksand', sans-serif;
     }
 
@@ -166,7 +168,7 @@
     <div class="container">
       <section id="welcome">
         <h2>Welcome!</h2>
-        <p>My name is Scott, and I'm a professional organizer in Southeast, Michigan.</p>
+        <p>My name is Scott, and I'm a professional organizer in Southeast Michigan.</p>
         <p>I offer two methods to home organizing, as shown below.</p>
       </section>
 
