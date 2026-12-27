@@ -7,6 +7,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Scott Organizing Co. | Southeast Michigan Organizing</title>
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
   <style>
     html, body {
       margin: 0;
@@ -16,6 +19,7 @@
       flex-direction: column;
       overscroll-behavior: none;
       font-family: 'Quicksand', sans-serif;
+      @media (max-width: 481px) {font-family: 'Nunito Sans', sans-serif;}
     }
 
     body {
@@ -106,20 +110,7 @@
         padding: 20px;
         border-radius: 0px;
         box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        position: relative; /* Important for mobile background */
-        isolation: isolate; /* Important for mobile background */
       }
-
-      .container::before { /* Important for mobile background */
-        content: "";
-        position: absolute;
-        inset: 0; /* Stretches to fill the container */
-        background-image: url('organized_room.webp');
-        background-size: cover;
-        background-position: center;
-        opacity: 0.1; /* Adjusts only the image opacity */
-        z-index: -1;
-}
     }
 
     section {
